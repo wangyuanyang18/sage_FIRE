@@ -1,0 +1,5 @@
+{
+  "name": "Sage FIRE Calculator",
+  "description": "A modern, aesthetic Financial Independence, Retire Early (FIRE) calculator designed with a mobile-first approach. Features real-time projections, investment tracking, and a soothing sage-green interface.",
+  "requestFramePermissions": []
+}
